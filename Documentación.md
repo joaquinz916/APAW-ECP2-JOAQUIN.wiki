@@ -15,4 +15,4 @@ Ejemplo: `POST /users  {Joaquin,1991-12-16}`
 
  Entrada | Respuesta | Respuesta por nombre o fecha vacía
 --|--|--
-`Name: String` Nombre del usuario <br>`Birthday: Calendar` Fecha de nacimiento | `CREATED (201)` | `BAD_REQUEST(400)` <br> `{"error":"NameFieldNotFoundException"}` <br> `{"error":"BirthdayFieldNotFoundException"}`
+`Name: String` Nombre del usuario <br>`Birthday: Calendar` Fecha de nacimiento | `CREATED (201)` | `BAD_REQUEST(400)` <br> `{"error":"NameEmptyException"}` <br> `{"error":"DateEmptyException"}`
