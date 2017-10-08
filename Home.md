@@ -1,1 +1,1 @@
-Welcome to the APAW-ECP2-JOAQUIN wiki!
+## Práctica sobre patrones de diseño en Java
