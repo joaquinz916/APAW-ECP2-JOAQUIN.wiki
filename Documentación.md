@@ -23,3 +23,10 @@ Ejemplo: `GET /users/2`
 Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
 --|--|--
 -- | `OK (200) {"id":2,"name":"Joaquin","birthday":"1991-12-16"}` | `BAD_REQUEST(400)`<br> `{"error":"UserIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
+
+## Asignar Rol a un usuario para autenticación `POST/authentication` 
+Ejemplo: `POST/authentication {1,1}`
+
+Parámetros | Respuesta | Respuesta si<br>_usuario_ no existe
+--|--|--
+`userId: int` Id del usuario <br>`Rol: Rol` Rol asignado| `CREATED (201)` | `BAD_REQUEST(400)`<br> `{"error":"UserIdNotFoundException"}`
