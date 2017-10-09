@@ -30,3 +30,10 @@ Ejemplo: `POST/authentication {1,1}`
 Parámetros | Respuesta | Respuesta si<br>_usuario_ no existe
 --|--|--
 `userId: int` Id del usuario <br>`Rol: Rol` Rol asignado| `CREATED (201)` | `BAD_REQUEST(400)`<br> `{"error":"UserIdNotFoundException"}`
+
+## Eiminar un usuario `DELETE /votes/{id}` 
+Ejemplo: `DELETE /votes/1`
+
+Parámetros | Respuesta
+--|--
+--- | OK (200) {"Name":"Joaquin","active":true} {}`
