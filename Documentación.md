@@ -36,4 +36,4 @@ Ejemplo: `DELETE /votes/1`
 
 Parámetros | Respuesta
 --|--
---- | OK (200) {"Name":"Joaquin","active":true} {}`
+--- | OK (200) {}`
