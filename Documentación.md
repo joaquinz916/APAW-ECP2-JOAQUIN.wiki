@@ -16,3 +16,10 @@ Ejemplo: `POST /users  {Joaquin,1991-12-16}`
  Entrada | Respuesta | Respuesta por nombre o fecha vacía
 --|--|--
 `Name: String` Nombre del usuario <br>`Birthday: Calendar` Fecha de nacimiento | `CREATED (201)` | `BAD_REQUEST(400)` <br> `{"error":"NameEmptyException"}` <br> `{"error":"DateEmptyException"}`
+
+## Obtener la información de un usuario `GET/users/{id}` 
+Ejemplo: `GET /users/2`
+
+Parámetros | Respuesta | Respuesta si<br>_id_ no existe<br>_id_ no entero
+--|--|--
+-- | `OK (200) {"id":2,"name":"Joaquin","birthday":"1991-12-16"}` | `BAD_REQUEST(400)`<br> `{"error":"UserIdNotFoundException"}`<br>`{"error":"RequestInvalidException"}`
